@@ -1,0 +1,156 @@
+body {
+    background-color: #1E1E1E;
+}
+
+@font-face {
+    font-family: "GoogleSans";
+    src: url('fonts/GoogleSans-VariableFont_GRAD,opsz,wght.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Barlow";
+    src: url(fonts/Barlow-Light.ttf) format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+
+h1, h2, h3 {
+    font-size: 4rem;
+    color: #FFFFFF;
+    font-family: 'Barlow';
+    font-weight: 300;
+}
+
+p {
+    font-size: 1.3rem;
+    color: #FFFFFF;
+    font-family: 'GoogleSans';
+    font-weight: 200;
+}
+
+.espaco {
+    padding-left: 3%;
+    margin-bottom: 5%;
+}
+
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    z-index: 1000;
+    background-color: #FA6A00;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 40.5rem;
+}
+
+#ref-main {
+    width: 30rem;
+}
+
+.botoes-main {
+    display: flex;
+    flex-direction: row;
+    width: 12rem;
+    margin: 1.5rem;
+    justify-content: space-around;
+}
+
+.botoes-main.facebook {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-image: url(assets/face-irmaos.png);
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+}
+
+.botoes-main.facebook:hover {
+    background-image: url(assets/face-azul.png);
+}
+
+.botoes-main.insta {
+    width: 3.5rem;
+    height: 3.5rem;
+    background-image: url(assets/insta-irmaos.png);
+    background-size: cover;
+    background-position: center;
+    transition: 0.3s;
+}
+
+.botoes-main.insta:hover {
+    background-image: url(assets/insta-azul.png);
+}
+
+#img-of {
+    width: 28rem;
+    flex-flow: nowrap;
+}
+
+@keyframes aparecerSuave {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#agendar {
+    transition: transform 0.7s ease;
+    cursor:pointer;
+    animation: aparecerSuave 2s ease-out forwards;
+}
+
+#agendar :hover {
+  transform: scale(1.1);
+}
+
+.of{
+    display: flex;
+    flex-direction: column;
+}
+
+#itens-of {
+    background-image: url(assets/group01.jpg);
+    background-position: center;
+    height: 37rem;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#info-bio {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 40rem;
+}
+
+.loc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
